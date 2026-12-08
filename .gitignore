@@ -1,0 +1,28 @@
+# generated / scratch
+__pycache__/
+*.log
+*.dsn
+*.ses
+*.json
+*.bak
+*.try
+*-backups/
+*.kicad_prl
+fp-info-cache
+# tools (download separately, see README)
+freerouting.jar
+# superseded experiments (v0.1 full board, 62x42 4-layer)
+old_c72/
+compact/
+/dynacam.kicad_pcb
+/dynacam.kicad_sch
+/dynacam.kicad_pro
+/drc*.rpt
+/erc.rpt
+/bom_jlc.csv
+/place.*
+/routed.*
+/dynacam_placement.png
+/dynacam_schematic.pdf
+/design_v01.py
+/stitch.py

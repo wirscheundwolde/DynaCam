@@ -26,3 +26,7 @@ compact/
 /dynacam_schematic.pdf
 /design_v01.py
 /stitch.py
+# 3D: commit the small VRML models, not the 35 MB of STEP
+lib/dyn.3dshapes/*.step
+renders/blend/
+tube/drc_place.rpt

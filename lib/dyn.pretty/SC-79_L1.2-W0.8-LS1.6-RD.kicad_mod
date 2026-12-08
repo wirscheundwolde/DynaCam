@@ -24,7 +24,7 @@
 	(fp_line (start 0.60 0.40) (end -0.60 0.40) (layer F.CrtYd) (width 0.05))
 	(fp_poly (pts (xy -0.599999 -0.552399) (xy -0.599999 -0.332410) (xy -0.904799 -0.332410) (xy -0.904799 -0.552399) (xy -0.599999 -0.552399)) (stroke (width 0) (type solid)) (fill solid) (layer "F.SilkS"))
 	(fp_poly (pts (xy -0.599999 0.552399) (xy -0.599999 0.332410) (xy -0.904799 0.332410) (xy -0.904799 0.552399) (xy -0.599999 0.552399)) (stroke (width 0) (type solid)) (fill solid) (layer "F.SilkS"))
-	(model "dyn.3dshapes/SC-79_L1.2-W0.8-LS1.6-RD.wrl"
+	(model "${KIPRJMOD}/lib/dyn.3dshapes/SC-79_L1.2-W0.8-LS1.6-RD.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

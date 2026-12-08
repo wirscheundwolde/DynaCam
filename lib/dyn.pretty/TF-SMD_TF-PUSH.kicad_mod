@@ -88,7 +88,7 @@
 	(fp_line (start 7.38 6.09) (end 7.38 9.69) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 7.38 9.69) (end 7.38 9.69) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 7.38 9.69) (end 4.39 9.69) (layer F.CrtYd) (width 0.05))
-	(model "dyn.3dshapes/TF-SMD_TF-PUSH.wrl"
+	(model "${KIPRJMOD}/lib/dyn.3dshapes/TF-SMD_TF-PUSH.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

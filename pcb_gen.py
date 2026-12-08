@@ -51,10 +51,12 @@ def overlap(a, c, m=0.25):
 obst = {"F": [], "B": []}
 # antenna keepout (ESP32 module antenna sits at board top edge, x 82..100, y 0..7.6)
 HOLES = getattr(design, "HOLES", [(3.5, 46.5), (51, 46.5)])
-ANT = [BW - 19.5, 0, BW, 7.6]
+ANT = getattr(design, "ANT", (BW - 19.5, 0, BW, 7.6))
+ANT = list(ANT) if ANT else None
 for x, y in HOLES:
     obst["F"].append([x - 3.2, y - 3.2, x + 3.2, y + 3.2]); obst["B"].append([x - 3.2, y - 3.2, x + 3.2, y + 3.2])
-obst["F"].append(ANT)
+if ANT:
+    obst["F"].append(ANT)
 
 placed = []
 fixed = [p for p in design.P if p["at"]]
@@ -111,12 +113,24 @@ for p in fixed + loose:
             print("WARN overlap", p["ref"], q2)
     placed.append((p["ref"], r, p["side"]))
     fp.Reference().SetTextSize(V(0.8, 0.8)); fp.Reference().SetTextThickness(MM(0.12))
+    if getattr(design, "REFS_ON_FAB", True):   # keep the silkscreen clean; designators live on F.Fab
+        fp.Reference().SetLayer(pcbnew.F_Fab if p["side"] == "F" else pcbnew.B_Fab)
 
-# outline with 2 mm corner radius
-pts = [(0, 0), (BW, 0), (BW, BH), (0, BH)]
-for i in range(4):
+# outline, optionally with rounded corners
+CR = getattr(design, "CORNER_R", 0)
+def edge_seg(a, c):
     s = pcbnew.PCB_SHAPE(b); s.SetShape(pcbnew.SHAPE_T_SEGMENT); s.SetLayer(pcbnew.Edge_Cuts)
-    s.SetStart(V(*pts[i])); s.SetEnd(V(*pts[(i + 1) % 4])); s.SetWidth(MM(0.1)); b.Add(s)
+    s.SetStart(V(*a)); s.SetEnd(V(*c)); s.SetWidth(MM(0.1)); b.Add(s)
+def edge_arc(center, start, end):
+    s = pcbnew.PCB_SHAPE(b); s.SetShape(pcbnew.SHAPE_T_ARC); s.SetLayer(pcbnew.Edge_Cuts)
+    mid_ang = math.atan2((start[1] + end[1]) / 2 - center[1], (start[0] + end[0]) / 2 - center[0])
+    mid = (center[0] + CR * math.cos(mid_ang), center[1] + CR * math.sin(mid_ang))
+    s.SetArcGeometry(V(*start), V(*mid), V(*end)); s.SetWidth(MM(0.1)); b.Add(s)
+edge_seg((CR, 0), (BW - CR, 0)); edge_seg((BW, CR), (BW, BH - CR))
+edge_seg((BW - CR, BH), (CR, BH)); edge_seg((0, BH - CR), (0, CR))
+if CR:
+    edge_arc((BW - CR, CR), (BW - CR, 0), (BW, CR)); edge_arc((BW - CR, BH - CR), (BW, BH - CR), (BW - CR, BH))
+    edge_arc((CR, BH - CR), (CR, BH), (0, BH - CR)); edge_arc((CR, CR), (0, CR), (CR, 0))
 # M3 mounting holes
 for x, y in HOLES:
     fp = load("MountingHole:MountingHole_3.2mm_M3"); fp.SetPosition(V(x, y)); fp.SetReference("H%d" % (len(placed)))
@@ -144,13 +158,41 @@ full = [(0.3, 0.3), (BW - 0.3, 0.3), (BW - 0.3, BH - 0.3), (0.3, BH - 0.3)]
 zone(pcbnew.F_Cu, "GND", full); zone(pcbnew.B_Cu, "GND", full)
 if LAYERS == 4:
     zone(pcbnew.In1_Cu, "GND", full)
-for L in ((pcbnew.F_Cu, pcbnew.B_Cu, pcbnew.In1_Cu, pcbnew.In2_Cu) if LAYERS == 4 else (pcbnew.F_Cu, pcbnew.B_Cu)):
+for L in (() if not ANT else (pcbnew.F_Cu, pcbnew.B_Cu, pcbnew.In1_Cu, pcbnew.In2_Cu) if LAYERS == 4 else (pcbnew.F_Cu, pcbnew.B_Cu)):
     zone(L, None, [(ANT[0], 0), (BW, 0), (BW, ANT[3]), (ANT[0], ANT[3])], keepout=True)
 
 # silkscreen labels
-for txt, x, y, sz in getattr(design, "SILK", [("DynaCam v0.1", 22, 47.5, 1.2), ("DYNAMO", 5.5, 13.5, 0.9), ("18650 on back", 30, 47.5, 0.8)]):
-    t = pcbnew.PCB_TEXT(b); t.SetText(txt); t.SetPosition(V(x, y)); t.SetLayer(pcbnew.F_SilkS)
-    t.SetTextSize(V(sz, sz)); t.SetTextThickness(MM(sz * 0.15)); b.Add(t)
+for s in getattr(design, "SILK", [("DynaCam v0.1", 22, 47.5, 1.2), ("DYNAMO", 5.5, 13.5, 0.9), ("18650 on back", 30, 47.5, 0.8)]):
+    txt, x, y, sz = s[:4]
+    back = len(s) > 5 and s[5] == "B"
+    t = pcbnew.PCB_TEXT(b); t.SetText(txt); t.SetPosition(V(x, y)); t.SetLayer(pcbnew.B_SilkS if back else pcbnew.F_SilkS)
+    if back:
+        t.SetMirrored(True)
+    t.SetTextSize(V(sz, sz)); t.SetTextThickness(MM(sz * 0.15))
+    if len(s) > 4:
+        t.SetTextAngleDegrees(s[4])
+    b.Add(t)
 
 b.Save("dynacam.kicad_pcb")
+# board stackup colours (used by the 3D viewer/renders and as a note for fab): written into the file directly
+SC = getattr(design, "STACKUP_COLORS", None)
+if SC:
+    txt = open("dynacam.kicad_pcb").read()
+    stack = """(stackup
+\t\t\t(layer "F.SilkS" (type "Top Silk Screen") (color "%(silk)s"))
+\t\t\t(layer "F.Paste" (type "Top Solder Paste"))
+\t\t\t(layer "F.Mask" (type "Top Solder Mask") (color "%(mask)s") (thickness 0.01))
+\t\t\t(layer "F.Cu" (type "copper") (thickness 0.035))
+\t\t\t(layer "dielectric 1" (type "core") (thickness 1.51) (material "FR4") (epsilon_r 4.5) (loss_tangent 0.02))
+\t\t\t(layer "B.Cu" (type "copper") (thickness 0.035))
+\t\t\t(layer "B.Mask" (type "Bottom Solder Mask") (color "%(mask)s") (thickness 0.01))
+\t\t\t(layer "B.Paste" (type "Bottom Solder Paste"))
+\t\t\t(layer "B.SilkS" (type "Bottom Silk Screen") (color "%(silk)s"))
+\t\t\t(copper_finish "HAL lead-free")
+\t\t\t(dielectric_constraints no)
+\t\t)
+\t\t""" % SC
+    if "(stackup" not in txt:
+        txt = txt.replace("(setup\n\t\t", "(setup\n\t\t" + stack, 1)
+        open("dynacam.kicad_pcb", "w").write(txt)
 print("placed", len(placed), "footprints")

@@ -33,7 +33,7 @@
 	(fp_line (start -3.33 -1.71) (end 3.32 -1.71) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 3.32 -1.71) (end 3.32 1.04) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 3.32 1.04) (end -3.33 1.04) (layer F.CrtYd) (width 0.05))
-	(model "dyn.3dshapes/SW-SMD_MSS12C02LS-HB2.0-1.wrl"
+	(model "${KIPRJMOD}/lib/dyn.3dshapes/SW-SMD_MSS12C02LS-HB2.0-1.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

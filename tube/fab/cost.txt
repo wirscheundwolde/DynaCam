@@ -1,0 +1,43 @@
+U10                          ESP32-S3-WROOM-1U-N16R C3013946   ESP32-S3-WROOM-1U-N16R8  $ 5.1517  $ 25.76 extended
+C3,C4,C5,C22                 22uF                   C45783     CL21A226MAQNNNE          $ 0.2384  $  4.77 basic
+C9,C10,C17,C29               10uF                   C15850     CL21A106KAYNNNE          $ 0.0692  $  1.38 basic
+Q4,Q5                        AO3401A                C15127     AO3401A                  $ 0.1025  $  1.02 basic
+D1,D2,D3,D4,D5,D9,D11        B5819W                 C8598      B5819W SL                $ 0.0284  $  0.99 basic
+J2                           USB-C                  C165948    TYPE-C-31-M-12           $ 0.1872  $  0.94 extended
+U3                           TP4056                 C16581     TP4056-42-ESOP8          $ 0.1859  $  0.93 preferred
+Q1,Q2                        AO3400A                C20917     AO3400A                  $ 0.0895  $  0.90 basic
+J3                           Camera FPC 24P         C262669    AFC01-S24FCA-00          $ 0.1210  $  0.60 extended
+U7                           TLV75801 3V3           C2877852   TLV75801PDBVR            $ 0.1152  $  0.58 extended
+U8                           TLV75801 2V8           C2877852   TLV75801PDBVR            $ 0.1152  $  0.58 extended
+U9                           TLV75801 1V2           C2877852   TLV75801PDBVR            $ 0.1152  $  0.58 extended
+C6,C23,C25,C26,C27,C28,C30   100nF                  C14663     CC0603KRX7R9BB104        $ 0.0141  $  0.49 basic
+C16,C19,C20,C21,C31,C24      1uF                    C15849     CL10A105KB8NNNC          $ 0.0152  $  0.46 basic
+U2                           LM393                  C7955      LM393DR2G                $ 0.0666  $  0.33 basic
+J4                           microSD                C393941    TF PUSH                  $ 0.0666  $  0.33 extended
+R7,R13,R14,R21,R24,R30,R31,R 10k                    C25804     0603WAF1002T5E           $ 0.0052  $  0.29 basic
+TH1                          10k B3380 NTC          C524647    NCU18XH103J60RB          $ 0.0567  $  0.28 extended
+U1                           CJ431 2.5V             C3113      CJ431                    $ 0.0323  $  0.16 basic
+D6                           SMF6.5CA               C19077501  SMF6.5CA                 $ 0.0296  $  0.15 preferred
+SW2                          RESET                  C393942    TS24CA                   $ 0.0243  $  0.12 extended
+SW3                          BOOT / SAVE CLIP       C393942    TS24CA                   $ 0.0243  $  0.12 extended
+R6,R9,R11,R19,R40,R46,R47    100k                   C25803     0603WAF1003T5E           $ 0.0031  $  0.11 basic
+D12                          1N5819WS               C191023    1N5819WS                 $ 0.0139  $  0.07 basic
+R5,R41,R43,R45,R25           20k                    C4184      0603WAF2002T5E           $ 0.0022  $  0.06 basic
+R50,R27,R28                  4.7k                   C23162     0603WAF4701T5E           $ 0.0028  $  0.04 basic
+D10                          red                    C2286      KT-0603R                 $ 0.0077  $  0.04 basic
+R4                           22k                    C31850     0603WAF2202T5E           $ 0.0042  $  0.02 basic
+R3,R20                       1k                     C21190     0603WAF1001T5E           $ 0.0020  $  0.02 basic
+R22,R23                      1M                     C22935     0603WAF1004T5E           $ 0.0020  $  0.02 basic
+R15                          5.6k                   C23189     0603WAF5601T5E           $ 0.0032  $  0.02 basic
+R17,R18                      5.1k                   C23186     0603WAF5101T5E           $ 0.0015  $  0.01 basic
+R42                          82k                    C23254     0603WAF8202T5E           $ 0.0027  $  0.01 basic
+R8                           2.4k                   C22940     0603WAF2401T5E           $ 0.0026  $  0.01 basic
+R44                          24k                    C23352     0603WAF2402T5E           $ 0.0024  $  0.01 basic
+R16                          120k                   C25808     0603WAF1203T5E           $ 0.0015  $  0.01 basic
+JP2                          No light: keep bridged            -                        $ 0.0000  $  0.00 
+TP1                          TXD                               -                        $ 0.0000  $  0.00 
+TP3                          GND                               -                        $ 0.0000  $  0.00 
+not assembled by JLC: J1    Harness: DYN, DYN_RET, LIGHT, LIGHT_RET
+not assembled by JLC: BT1   Battery +/- (protected 18650 leads)
+
+parts for 5 boards: $42.21  (= $8.44/board); unique extended parts: 7

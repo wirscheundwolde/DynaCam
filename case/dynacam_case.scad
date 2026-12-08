@@ -33,10 +33,11 @@ function by(y) = wall + clr + (BD - y);   // board y -> case Y
 cam_x   = 45.0;  // J3 camera FPC centre
 sd_x    = 23.0;  // J4 microSD centre
 usb_y   = 32.5;  // J2 USB-C centre (board y)
-dyn_y   = 7.0;   // J1 dynamo terminal (board y)
-save_xy = [40.0, 6.0];    // SW3 BOOT / SAVE CLIP
-rst_xy  = [40.0, 12.0];   // SW2 RESET
-led_xy  = [40.0, 16.5];  // D10
+dyn_y   = 6.8;   // J1 dynamo terminal (board y)
+light_y = 17.8;  // J5 series-light terminal (board y)
+save_xy = [45.0, 4.0];    // SW3 BOOT / SAVE CLIP
+rst_xy  = [45.0, 10.6];  // SW2 RESET
+led_xy  = [45.0, 15.0];  // D10
 cell_wire_y = 25.0;      // BT1 solder pads (board y); leads drop down in the left gap
 
 // ---------------------------------------------------------------- helpers
@@ -45,7 +46,8 @@ module ears_outline(h) {   // body + screw ears on left/right
   hull() { rbox(OW, OD, h, r_out); translate([-boss+wall, 0, 0]) rbox(OWb, ODb, h, r_out); }
 }
 sx = (boss - wall)/2;
-screw_pos = [[-sx, 7], [-sx, OD-7], [OW + sx, 7], [OW + sx, OD-7]];
+// left screws sit between/below the two cable glands (case Y = by(dyn_y) ~ 40 and by(light_y) ~ 29)
+screw_pos = [[-sx, 7], [-sx, 20], [OW + sx, 7], [OW + sx, OD-7]];
 
 // ---------------------------------------------------------------- base
 module base() {
@@ -65,8 +67,8 @@ module base() {
     // RIGHT: USB-C
     translate([OW - wall - 1, by(usb_y) - 4.9, z_top + 0.0]) rotate([0, 90, 0]) translate([-1.65, 0, 0])
       hull() for (y=[1.65, 9.8-1.65]) translate([0, y, 0]) rotate([0, 0, 0]) cylinder(r=1.9, h=wall + 2 + boss);
-    // LEFT: dynamo cable gland (M8 gland or 4 mm cable + grommet)
-    translate([-boss, by(dyn_y), z_top + 1.5]) rotate([0, 90, 0]) cylinder(d=8.2, h=boss + wall + 2);
+    // LEFT: dynamo + light cable glands (M8 gland or 4 mm cable + grommet); leave the light one plugged if unused
+    for (gy = [dyn_y, light_y]) translate([-boss, by(gy), z_top + 1.5]) rotate([0, 90, 0]) cylinder(d=8.2, h=boss + wall + 2);
   }
   // board ledge (1.4 mm) around the cavity, notched for battery leads at J5
   difference() {
@@ -155,5 +157,8 @@ else if (part == "plunger") plunger();
 else if (part == "sdplug") sdplug();
 else if (part == "gasket") gasket();
 else if (part == "closed") { color("#2b3440") base(); color("#3d4a5a") lid(); }
+else if (part == "lid_inplace") lid();
+else if (part == "cell") translate([wall + IW/2 - cell_l/2, wall + ID/2, floor_t + cell_d/2 + 0.6]) rotate([0, 90, 0]) cylinder(d=cell_d, h=cell_l);
 else { color("#3a4a5a") base(); board_ghost(); color("#5a7a9a", 0.55) translate([0, 0, 8]) lid(); }
+echo(str("RENDER z_board=", z_board, " bx0=", bx(0), " by_front=", by(BD), " lens_z=", lens_z, " lens_x=", bx(cam_x), " split=", split, " H=", H, " OW=", OW, " OD=", OD, " wall=", wall));
 echo(str("Outer size: ", OWb, " x ", OD, " x ", H, " mm (+ ", 9.5 + 7.5, " mm mount)"));

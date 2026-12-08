@@ -27,7 +27,7 @@
 	(fp_line (start -0.65 1.47) (end -0.65 1.47) (layer F.CrtYd) (width 0.05))
 	(fp_line (start -0.65 1.47) (end 0.65 1.47) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 0.65 1.47) (end 0.65 -1.47) (layer F.CrtYd) (width 0.05))
-	(model "dyn.3dshapes/SOT-23-3_L3.0-W1.3-P1.90-LS2.5-BR.wrl"
+	(model "${KIPRJMOD}/lib/dyn.3dshapes/SOT-23-3_L3.0-W1.3-P1.90-LS2.5-BR.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 270))

@@ -1,0 +1,751 @@
+** Drc report for dynacam.kicad_pcb **
+** Created on 2026-12-08T23:20:38+0000 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 33 DRC violations **
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(0.3000 mm, 0.3000 mm): Zone [GND] on F.Cu, priority 0
+    @(17.3000 mm, 24.9000 mm): Pad 2 [GND] of SW2 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2675 mm)
+    Rule: board setup constraints edge; error
+    @(1.5000 mm, 0.0000 mm): Segment on Edge.Cuts
+    @(61.5675 mm, 0.6675 mm): Track [DYN_RET] on B.Cu, length 5.3350 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2675 mm)
+    Rule: board setup constraints edge; error
+    @(1.5000 mm, 0.0000 mm): Segment on Edge.Cuts
+    @(63.1000 mm, 2.2000 mm): Track [DYN_RET] on B.Cu, length 2.1673 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2675 mm)
+    Rule: board setup constraints edge; error
+    @(1.5000 mm, 0.0000 mm): Segment on Edge.Cuts
+    @(56.2325 mm, 0.6675 mm): Track [DYN_RET] on B.Cu, length 2.1673 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2925 mm)
+    Rule: board setup constraints edge; error
+    @(1.5000 mm, 0.0000 mm): Segment on Edge.Cuts
+    @(44.2400 mm, 0.7883 mm): Track [DONE_N] on F.Cu, length 0.5597 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2925 mm)
+    Rule: board setup constraints edge; error
+    @(1.5000 mm, 0.0000 mm): Segment on Edge.Cuts
+    @(43.8442 mm, 0.3925 mm): Track [DONE_N] on F.Cu, length 19.1755 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2925 mm)
+    Rule: board setup constraints edge; error
+    @(1.5000 mm, 0.0000 mm): Segment on Edge.Cuts
+    @(24.6687 mm, 0.3925 mm): Track [DONE_N] on F.Cu, length 4.5099 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2892 mm)
+    Rule: board setup constraints edge; error
+    @(86.5000 mm, 28.0000 mm): Segment on Edge.Cuts
+    @(35.2255 mm, 27.4108 mm): Via [USB_DP] on F.Cu - B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2892 mm)
+    Rule: board setup constraints edge; error
+    @(86.5000 mm, 28.0000 mm): Segment on Edge.Cuts
+    @(71.4757 mm, 27.4108 mm): Via [USB_DP] on F.Cu - B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2707 mm)
+    Rule: board setup constraints edge; error
+    @(86.5000 mm, 28.0000 mm): Segment on Edge.Cuts
+    @(9.4907 mm, 27.4293 mm): Via [FB12] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1002 mm)
+    Local override; error
+    @(80.8300 mm, 25.9500 mm): Pad A1B12 [GND] of J2 on F.Cu
+    @(80.8300 mm, 25.1500 mm): Pad A4B9 [VBUS] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1499 mm)
+    Local override; error
+    @(80.8300 mm, 25.1500 mm): Pad A4B9 [VBUS] of J2 on F.Cu
+    @(80.8300 mm, 24.5000 mm): Pad B8 [<no net>] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1000 mm)
+    Local override; error
+    @(80.8300 mm, 19.5500 mm): Pad B1A12 [GND] of J2 on F.Cu
+    @(80.8300 mm, 20.3500 mm): Pad B4A9 [VBUS] of J2 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1498 mm)
+    Local override; error
+    @(80.8300 mm, 20.3500 mm): Pad B4A9 [VBUS] of J2 on F.Cu
+    @(80.8300 mm, 21.0000 mm): Pad B5 [CC2] of J2 on F.Cu
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(39.5000 mm, 15.4500 mm): Segment of U7 on F.Silkscreen
+    @(40.4000 mm, 15.2000 mm): PCB text '3V3' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(41.3000 mm, 15.4500 mm): Segment of U7 on F.Silkscreen
+    @(40.4000 mm, 15.2000 mm): PCB text '3V3' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(39.5000 mm, 15.4500 mm): Segment of U7 on F.Silkscreen
+    @(40.4000 mm, 15.2000 mm): PCB text '3V3' on F.Silkscreen
+[lib_footprint_mismatch]: Footprint 'TF-SMD_TF-PUSH' does not match copy in library 'dyn'.
+    Local override; warning
+    @(79.5000 mm, 8.8000 mm): Footprint J4
+[lib_footprint_mismatch]: Footprint 'SW-SMD_2P-TS24CA' does not match copy in library 'dyn'.
+    Local override; warning
+    @(19.0000 mm, 25.8700 mm): Footprint SW2
+[lib_footprint_mismatch]: Footprint 'SW-SMD_2P-TS24CA' does not match copy in library 'dyn'.
+    Local override; warning
+    @(30.0000 mm, 25.8700 mm): Footprint SW3
+[lib_footprint_mismatch]: Footprint 'USB-C_SMD-TYPE-C-31-M-12_1' does not match copy in library 'dyn'.
+    Local override; warning
+    @(83.3000 mm, 22.7500 mm): Footprint J2
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(86.5000 mm, 1.5000 mm): Arc on Edge.Cuts
+    @(89.2000 mm, 0.8000 mm): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(88.0000 mm, 1.5000 mm): Segment on Edge.Cuts
+    @(89.2000 mm, 16.0400 mm): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(0.0000 mm, 26.5000 mm): Segment on Edge.Cuts
+    @(-0.0500 mm, 5.7400 mm): Segment of J3 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(0.0000 mm, 26.5000 mm): Segment on Edge.Cuts
+    @(-0.0500 mm, 22.2600 mm): Segment of J3 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(0.0000 mm, 26.5000 mm): Segment on Edge.Cuts
+    @(0.0500 mm, 22.2500 mm): Segment of J3 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(0.0000 mm, 26.5000 mm): Segment on Edge.Cuts
+    @(2.0400 mm, 5.7400 mm): Segment of J3 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(86.5000 mm, 28.0000 mm): Segment on Edge.Cuts
+    @(18.0000 mm, 28.3000 mm): Segment of SW2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(86.5000 mm, 28.0000 mm): Segment on Edge.Cuts
+    @(20.0000 mm, 28.3000 mm): Segment of SW2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(86.5000 mm, 28.0000 mm): Segment on Edge.Cuts
+    @(29.0000 mm, 28.3000 mm): Segment of SW3 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(86.5000 mm, 28.0000 mm): Segment on Edge.Cuts
+    @(31.0000 mm, 28.3000 mm): Segment of SW3 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(88.0000 mm, 1.5000 mm): Segment on Edge.Cuts
+    @(88.3900 mm, 18.2800 mm): Segment of J2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(86.5000 mm, 26.5000 mm): Arc on Edge.Cuts
+    @(88.3900 mm, 27.2200 mm): Segment of J2 on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 204 Footprint errors **
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(50.5000 mm, 25.6000 mm): Footprint BT1
+[net_conflict]: Pad net (VBAT) doesn't match net given by schematic (/VBAT).
+    Local override; warning
+    @(50.5000 mm, 25.6000 mm): PTH pad 1 [VBAT] of BT1
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(55.1000 mm, 25.6000 mm): PTH pad 2 [GND] of BT1
+[net_conflict]: Pad net (VIN) doesn't match net given by schematic (/VIN).
+    Local override; warning
+    @(60.2000 mm, 14.5500 mm): Pad 1 [VIN] of C3 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(60.2000 mm, 12.6500 mm): Pad 2 [GND] of C3 on F.Cu
+[net_conflict]: Pad net (VIN) doesn't match net given by schematic (/VIN).
+    Local override; warning
+    @(62.2000 mm, 14.5500 mm): Pad 1 [VIN] of C4 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(62.2000 mm, 12.6500 mm): Pad 2 [GND] of C4 on F.Cu
+[net_conflict]: Pad net (VIN) doesn't match net given by schematic (/VIN).
+    Local override; warning
+    @(64.2000 mm, 14.5500 mm): Pad 1 [VIN] of C5 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(64.2000 mm, 12.6500 mm): Pad 2 [GND] of C5 on F.Cu
+[net_conflict]: Pad net (VIN) doesn't match net given by schematic (/VIN).
+    Local override; warning
+    @(48.6000 mm, 15.7750 mm): Pad 1 [VIN] of C6 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(48.6000 mm, 14.2250 mm): Pad 2 [GND] of C6 on F.Cu
+[net_conflict]: Pad net (VIN) doesn't match net given by schematic (/VIN).
+    Local override; warning
+    @(40.4500 mm, 10.4000 mm): Pad 1 [VIN] of C9 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(42.3500 mm, 10.4000 mm): Pad 2 [GND] of C9 on F.Cu
+[net_conflict]: Pad net (VBAT) doesn't match net given by schematic (/VBAT).
+    Local override; warning
+    @(44.4500 mm, 10.4000 mm): Pad 1 [VBAT] of C10 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(46.3500 mm, 10.4000 mm): Pad 2 [GND] of C10 on F.Cu
+[net_conflict]: Pad net (VSYS) doesn't match net given by schematic (/VSYS).
+    Local override; warning
+    @(37.4000 mm, 17.7750 mm): Pad 1 [VSYS] of C16 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(37.4000 mm, 16.2250 mm): Pad 2 [GND] of C16 on F.Cu
+[net_conflict]: Pad net (3V3) doesn't match net given by schematic (/3V3).
+    Local override; warning
+    @(43.5000 mm, 17.9500 mm): Pad 1 [3V3] of C17 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(43.5000 mm, 16.0500 mm): Pad 2 [GND] of C17 on F.Cu
+[net_conflict]: Pad net (VSYS) doesn't match net given by schematic (/VSYS).
+    Local override; warning
+    @(5.6000 mm, 2.8750 mm): Pad 1 [VSYS] of C19 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(5.6000 mm, 1.3250 mm): Pad 2 [GND] of C19 on F.Cu
+[net_conflict]: Pad net (2V8) doesn't match net given by schematic (/2V8).
+    Local override; warning
+    @(7.5000 mm, 2.8750 mm): Pad 1 [2V8] of C20 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(7.5000 mm, 1.3250 mm): Pad 2 [GND] of C20 on F.Cu
+[net_conflict]: Pad net (VSYS) doesn't match net given by schematic (/VSYS).
+    Local override; warning
+    @(5.6000 mm, 26.2750 mm): Pad 1 [VSYS] of C21 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(5.6000 mm, 24.7250 mm): Pad 2 [GND] of C21 on F.Cu
+[net_conflict]: Pad net (3V3) doesn't match net given by schematic (/3V3).
+    Local override; warning
+    @(12.9000 mm, 3.0500 mm): Pad 1 [3V3] of C22 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(12.9000 mm, 1.1500 mm): Pad 2 [GND] of C22 on F.Cu
+[net_conflict]: Pad net (3V3) doesn't match net given by schematic (/3V3).
+    Local override; warning
+    @(14.7000 mm, 2.8750 mm): Pad 1 [3V3] of C23 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(14.7000 mm, 1.3250 mm): Pad 2 [GND] of C23 on F.Cu
+[net_conflict]: Pad net (EN) doesn't match net given by schematic (/EN).
+    Local override; warning
+    @(22.4000 mm, 26.2750 mm): Pad 1 [EN] of C24 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(22.4000 mm, 24.7250 mm): Pad 2 [GND] of C24 on F.Cu
+[net_conflict]: Pad net (VBAT_SENSE) doesn't match net given by schematic (/VBAT_SENSE).
+    Local override; warning
+    @(40.8000 mm, 25.3750 mm): Pad 1 [VBAT_SENSE] of C25 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(40.8000 mm, 23.8250 mm): Pad 2 [GND] of C25 on F.Cu
+[net_conflict]: Pad net (VIN_SENSE) doesn't match net given by schematic (/VIN_SENSE).
+    Local override; warning
+    @(46.2000 mm, 25.3750 mm): Pad 1 [VIN_SENSE] of C26 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(46.2000 mm, 23.8250 mm): Pad 2 [GND] of C26 on F.Cu
+[net_conflict]: Pad net (CAM_RST) doesn't match net given by schematic (/CAM_RST).
+    Local override; warning
+    @(12.9000 mm, 6.3750 mm): Pad 1 [CAM_RST] of C27 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(12.9000 mm, 4.8250 mm): Pad 2 [GND] of C27 on F.Cu
+[net_conflict]: Pad net (2V8) doesn't match net given by schematic (/2V8).
+    Local override; warning
+    @(14.7000 mm, 6.3750 mm): Pad 1 [2V8] of C28 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(14.7000 mm, 4.8250 mm): Pad 2 [GND] of C28 on F.Cu
+[net_conflict]: Pad net (SD_VDD) doesn't match net given by schematic (/SD_VDD).
+    Local override; warning
+    @(70.0500 mm, 13.3000 mm): Pad 1 [SD_VDD] of C29 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(71.9500 mm, 13.3000 mm): Pad 2 [GND] of C29 on F.Cu
+[net_conflict]: Pad net (SD_VDD) doesn't match net given by schematic (/SD_VDD).
+    Local override; warning
+    @(70.2250 mm, 11.4000 mm): Pad 1 [SD_VDD] of C30 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(71.7750 mm, 11.4000 mm): Pad 2 [GND] of C30 on F.Cu
+[net_conflict]: Pad net (1V2) doesn't match net given by schematic (/1V2).
+    Local override; warning
+    @(7.4000 mm, 26.2750 mm): Pad 1 [1V2] of C31 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(7.4000 mm, 24.7250 mm): Pad 2 [GND] of C31 on F.Cu
+[net_conflict]: Pad net (VRECT) doesn't match net given by schematic (/VRECT).
+    Local override; warning
+    @(50.0000 mm, 6.5000 mm): Pad 1 [VRECT] of D1 on F.Cu
+[net_conflict]: Pad net (DYN_A) doesn't match net given by schematic (/DYN_A).
+    Local override; warning
+    @(50.0000 mm, 9.9000 mm): Pad 2 [DYN_A] of D1 on F.Cu
+[net_conflict]: Pad net (VRECT) doesn't match net given by schematic (/VRECT).
+    Local override; warning
+    @(57.2000 mm, 6.5000 mm): Pad 1 [VRECT] of D2 on F.Cu
+[net_conflict]: Pad net (DYN_B) doesn't match net given by schematic (/DYN_B).
+    Local override; warning
+    @(57.2000 mm, 9.9000 mm): Pad 2 [DYN_B] of D2 on F.Cu
+[net_conflict]: Pad net (DYN_A) doesn't match net given by schematic (/DYN_A).
+    Local override; warning
+    @(52.4000 mm, 6.5000 mm): Pad 1 [DYN_A] of D3 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(52.4000 mm, 9.9000 mm): Pad 2 [GND] of D3 on F.Cu
+[net_conflict]: Pad net (DYN_B) doesn't match net given by schematic (/DYN_B).
+    Local override; warning
+    @(54.8000 mm, 6.5000 mm): Pad 1 [DYN_B] of D4 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(54.8000 mm, 9.9000 mm): Pad 2 [GND] of D4 on F.Cu
+[net_conflict]: Pad net (VIN) doesn't match net given by schematic (/VIN).
+    Local override; warning
+    @(59.6000 mm, 7.1000 mm): Pad 1 [VIN] of D5 on F.Cu
+[net_conflict]: Pad net (VRECT) doesn't match net given by schematic (/VRECT).
+    Local override; warning
+    @(59.6000 mm, 10.5000 mm): Pad 2 [VRECT] of D5 on F.Cu
+[net_conflict]: Pad net (VIN) doesn't match net given by schematic (/VIN).
+    Local override; warning
+    @(61.8000 mm, 7.0600 mm): Pad 1 [VIN] of D6 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(61.8000 mm, 10.5400 mm): Pad 2 [GND] of D6 on F.Cu
+[net_conflict]: Pad net (VSYS) doesn't match net given by schematic (/VSYS).
+    Local override; warning
+    @(61.9000 mm, 20.0000 mm): Pad 1 [VSYS] of D9 on F.Cu
+[net_conflict]: Pad net (VBUS) doesn't match net given by schematic (/VBUS).
+    Local override; warning
+    @(65.3000 mm, 20.0000 mm): Pad 2 [VBUS] of D9 on F.Cu
+[net_conflict]: Pad net (LED_K) doesn't match net given by schematic (/LED_K).
+    Local override; warning
+    @(73.2125 mm, 27.0000 mm): Pad 1 [LED_K] of D10 on F.Cu
+[net_conflict]: Pad net (LED) doesn't match net given by schematic (/LED).
+    Local override; warning
+    @(74.7875 mm, 27.0000 mm): Pad 2 [LED] of D10 on F.Cu
+[net_conflict]: Pad net (VIN) doesn't match net given by schematic (/VIN).
+    Local override; warning
+    @(61.9000 mm, 17.6000 mm): Pad 1 [VIN] of D11 on F.Cu
+[net_conflict]: Pad net (VBUS) doesn't match net given by schematic (/VBUS).
+    Local override; warning
+    @(65.3000 mm, 17.6000 mm): Pad 2 [VBUS] of D11 on F.Cu
+[net_conflict]: Pad net (PRIO_D) doesn't match net given by schematic (/PRIO_D).
+    Local override; warning
+    @(57.0000 mm, 20.7500 mm): Pad 1 [PRIO_D] of D12 on F.Cu
+[net_conflict]: Pad net (LIGHT_PRIO) doesn't match net given by schematic (/LIGHT_PRIO).
+    Local override; warning
+    @(57.0000 mm, 22.8500 mm): Pad 2 [LIGHT_PRIO] of D12 on F.Cu
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(50.5000 mm, 2.2000 mm): Footprint J1
+[net_conflict]: Pad net (DYN_A) doesn't match net given by schematic (/DYN_A).
+    Local override; warning
+    @(50.5000 mm, 2.2000 mm): PTH pad 1 [DYN_A] of J1
+[net_conflict]: Pad net (DYN_RET) doesn't match net given by schematic (/DYN_RET).
+    Local override; warning
+    @(54.7000 mm, 2.2000 mm): PTH pad 2 [DYN_RET] of J1
+[net_conflict]: Pad net (DYN_B) doesn't match net given by schematic (/DYN_B).
+    Local override; warning
+    @(58.9000 mm, 2.2000 mm): PTH pad 3 [DYN_B] of J1
+[net_conflict]: Pad net (DYN_RET) doesn't match net given by schematic (/DYN_RET).
+    Local override; warning
+    @(63.1000 mm, 2.2000 mm): PTH pad 4 [DYN_RET] of J1
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(81.5900 mm, 18.4200 mm): PTH pad 1 [GND] of J2
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(85.7700 mm, 18.4200 mm): PTH pad 2 [GND] of J2
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(85.7700 mm, 27.0800 mm): PTH pad 3 [GND] of J2
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(81.5900 mm, 27.0800 mm): PTH pad 4 [GND] of J2
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(80.8300 mm, 25.9500 mm): Pad A1B12 [GND] of J2 on F.Cu
+[net_conflict]: Pad net (VBUS) doesn't match net given by schematic (/VBUS).
+    Local override; warning
+    @(80.8300 mm, 25.1500 mm): Pad A4B9 [VBUS] of J2 on F.Cu
+[net_conflict]: Pad net (CC1) doesn't match net given by schematic (/CC1).
+    Local override; warning
+    @(80.8300 mm, 24.0000 mm): Pad A5 [CC1] of J2 on F.Cu
+[net_conflict]: Pad net (USB_DP) doesn't match net given by schematic (/USB_DP).
+    Local override; warning
+    @(80.8300 mm, 23.0000 mm): Pad A6 [USB_DP] of J2 on F.Cu
+[net_conflict]: Pad net (USB_DN) doesn't match net given by schematic (/USB_DN).
+    Local override; warning
+    @(80.8300 mm, 22.5000 mm): Pad A7 [USB_DN] of J2 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(J2-SBU1-PadA8)).
+    Local override; warning
+    @(80.8300 mm, 21.5000 mm): Pad A8 [<no net>] of J2 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(80.8300 mm, 19.5500 mm): Pad B1A12 [GND] of J2 on F.Cu
+[net_conflict]: Pad net (VBUS) doesn't match net given by schematic (/VBUS).
+    Local override; warning
+    @(80.8300 mm, 20.3500 mm): Pad B4A9 [VBUS] of J2 on F.Cu
+[net_conflict]: Pad net (CC2) doesn't match net given by schematic (/CC2).
+    Local override; warning
+    @(80.8300 mm, 21.0000 mm): Pad B5 [CC2] of J2 on F.Cu
+[net_conflict]: Pad net (USB_DP) doesn't match net given by schematic (/USB_DP).
+    Local override; warning
+    @(80.8300 mm, 22.0000 mm): Pad B6 [USB_DP] of J2 on F.Cu
+[net_conflict]: Pad net (USB_DN) doesn't match net given by schematic (/USB_DN).
+    Local override; warning
+    @(80.8300 mm, 23.5000 mm): Pad B7 [USB_DN] of J2 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(J2-SBU2-PadB8)).
+    Local override; warning
+    @(80.8300 mm, 24.5000 mm): Pad B8 [<no net>] of J2 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(J3-Pad1)).
+    Local override; warning
+    @(5.7300 mm, 8.2500 mm): Pad 1 [<no net>] of J3 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(5.7300 mm, 8.7500 mm): Pad 2 [GND] of J3 on F.Cu
+[net_conflict]: Pad net (CAM_SIOD) doesn't match net given by schematic (/CAM_SIOD).
+    Local override; warning
+    @(5.7300 mm, 9.2500 mm): Pad 3 [CAM_SIOD] of J3 on F.Cu
+[net_conflict]: Pad net (2V8) doesn't match net given by schematic (/2V8).
+    Local override; warning
+    @(5.7300 mm, 9.7500 mm): Pad 4 [2V8] of J3 on F.Cu
+[net_conflict]: Pad net (CAM_SIOC) doesn't match net given by schematic (/CAM_SIOC).
+    Local override; warning
+    @(5.7300 mm, 10.2500 mm): Pad 5 [CAM_SIOC] of J3 on F.Cu
+[net_conflict]: Pad net (CAM_RST) doesn't match net given by schematic (/CAM_RST).
+    Local override; warning
+    @(5.7300 mm, 10.7500 mm): Pad 6 [CAM_RST] of J3 on F.Cu
+[net_conflict]: Pad net (CAM_VSYNC) doesn't match net given by schematic (/CAM_VSYNC).
+    Local override; warning
+    @(5.7300 mm, 11.2500 mm): Pad 7 [CAM_VSYNC] of J3 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(5.7300 mm, 11.7500 mm): Pad 8 [GND] of J3 on F.Cu
+[net_conflict]: Pad net (CAM_HREF) doesn't match net given by schematic (/CAM_HREF).
+    Local override; warning
+    @(5.7300 mm, 12.2500 mm): Pad 9 [CAM_HREF] of J3 on F.Cu
+[net_conflict]: Pad net (1V2) doesn't match net given by schematic (/1V2).
+    Local override; warning
+    @(5.7300 mm, 12.7500 mm): Pad 10 [1V2] of J3 on F.Cu
+[net_conflict]: Pad net (3V3) doesn't match net given by schematic (/3V3).
+    Local override; warning
+    @(5.7300 mm, 13.2500 mm): Pad 11 [3V3] of J3 on F.Cu
+[net_conflict]: Pad net (CAM_Y9) doesn't match net given by schematic (/CAM_Y9).
+    Local override; warning
+    @(5.7300 mm, 13.7500 mm): Pad 12 [CAM_Y9] of J3 on F.Cu
+[net_conflict]: Pad net (CAM_XCLK) doesn't match net given by schematic (/CAM_XCLK).
+    Local override; warning
+    @(5.7300 mm, 14.2500 mm): Pad 13 [CAM_XCLK] of J3 on F.Cu
+[net_conflict]: Pad net (CAM_Y8) doesn't match net given by schematic (/CAM_Y8).
+    Local override; warning
+    @(5.7300 mm, 14.7500 mm): Pad 14 [CAM_Y8] of J3 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(5.7300 mm, 15.2500 mm): Pad 15 [GND] of J3 on F.Cu
+[net_conflict]: Pad net (CAM_Y7) doesn't match net given by schematic (/CAM_Y7).
+    Local override; warning
+    @(5.7300 mm, 15.7500 mm): Pad 16 [CAM_Y7] of J3 on F.Cu
+[net_conflict]: Pad net (CAM_PCLK) doesn't match net given by schematic (/CAM_PCLK).
+    Local override; warning
+    @(5.7300 mm, 16.2500 mm): Pad 17 [CAM_PCLK] of J3 on F.Cu
+[net_conflict]: Pad net (CAM_Y6) doesn't match net given by schematic (/CAM_Y6).
+    Local override; warning
+    @(5.7300 mm, 16.7500 mm): Pad 18 [CAM_Y6] of J3 on F.Cu
+[net_conflict]: Pad net (CAM_Y2) doesn't match net given by schematic (/CAM_Y2).
+    Local override; warning
+    @(5.7300 mm, 17.2500 mm): Pad 19 [CAM_Y2] of J3 on F.Cu
+[net_conflict]: Pad net (CAM_Y5) doesn't match net given by schematic (/CAM_Y5).
+    Local override; warning
+    @(5.7300 mm, 17.7500 mm): Pad 20 [CAM_Y5] of J3 on F.Cu
+[net_conflict]: Pad net (CAM_Y3) doesn't match net given by schematic (/CAM_Y3).
+    Local override; warning
+    @(5.7300 mm, 18.2500 mm): Pad 21 [CAM_Y3] of J3 on F.Cu
+[net_conflict]: Pad net (CAM_Y4) doesn't match net given by schematic (/CAM_Y4).
+    Local override; warning
+    @(5.7300 mm, 18.7500 mm): Pad 22 [CAM_Y4] of J3 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(J3-Pad23)).
+    Local override; warning
+    @(5.7300 mm, 19.2500 mm): Pad 23 [<no net>] of J3 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(J3-Pad24)).
+    Local override; warning
+    @(5.7300 mm, 19.7500 mm): Pad 24 [<no net>] of J3 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(3.0700 mm, 21.4500 mm): Pad 25 [GND] of J3 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(3.0700 mm, 6.5500 mm): Pad 26 [GND] of J3 on F.Cu
+[net_conflict]: Pad net (SD_D2) doesn't match net given by schematic (/SD_D2).
+    Local override; warning
+    @(74.2000 mm, 6.5500 mm): Pad 1 [SD_D2] of J4 on F.Cu
+[net_conflict]: Pad net (SD_D3) doesn't match net given by schematic (/SD_D3).
+    Local override; warning
+    @(74.2000 mm, 7.6500 mm): Pad 2 [SD_D3] of J4 on F.Cu
+[net_conflict]: Pad net (SD_CMD) doesn't match net given by schematic (/SD_CMD).
+    Local override; warning
+    @(74.2000 mm, 8.7500 mm): Pad 3 [SD_CMD] of J4 on F.Cu
+[net_conflict]: Pad net (SD_VDD) doesn't match net given by schematic (/SD_VDD).
+    Local override; warning
+    @(74.2000 mm, 9.8500 mm): Pad 4 [SD_VDD] of J4 on F.Cu
+[net_conflict]: Pad net (SD_CLK) doesn't match net given by schematic (/SD_CLK).
+    Local override; warning
+    @(74.2000 mm, 10.9500 mm): Pad 5 [SD_CLK] of J4 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(74.2000 mm, 12.0500 mm): Pad 6 [GND] of J4 on F.Cu
+[net_conflict]: Pad net (SD_D0) doesn't match net given by schematic (/SD_D0).
+    Local override; warning
+    @(74.2000 mm, 13.1500 mm): Pad 7 [SD_D0] of J4 on F.Cu
+[net_conflict]: Pad net (SD_D1) doesn't match net given by schematic (/SD_D1).
+    Local override; warning
+    @(74.2000 mm, 14.2500 mm): Pad 8 [SD_D1] of J4 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(75.2000 mm, 16.5500 mm): Pad 10 [GND] of J4 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(84.8000 mm, 16.5500 mm): Pad 11 [GND] of J4 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(84.8000 mm, 1.0500 mm): Pad 12 [GND] of J4 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(75.2000 mm, 1.9500 mm): Pad 13 [GND] of J4 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(J4-PadCD)).
+    Local override; warning
+    @(74.2000 mm, 15.3500 mm): Pad CD [<no net>] of J4 on F.Cu
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(61.0000 mm, 5.3000 mm): Footprint JP2
+[net_conflict]: Pad net (DYN_B) doesn't match net given by schematic (/DYN_B).
+    Local override; warning
+    @(60.3500 mm, 5.3000 mm): Pad 1 [DYN_B] of JP2 on F.Cu
+[net_conflict]: Pad net (DYN_RET) doesn't match net given by schematic (/DYN_RET).
+    Local override; warning
+    @(61.6500 mm, 5.3000 mm): Pad 2 [DYN_RET] of JP2 on F.Cu
+[net_conflict]: Pad net (SHUNT_G) doesn't match net given by schematic (/SHUNT_G).
+    Local override; warning
+    @(65.8000 mm, 9.9500 mm): Pad 1 [SHUNT_G] of Q1 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(65.8000 mm, 8.0500 mm): Pad 2 [GND] of Q1 on F.Cu
+[net_conflict]: Pad net (VRECT) doesn't match net given by schematic (/VRECT).
+    Local override; warning
+    @(63.8000 mm, 9.0000 mm): Pad 3 [VRECT] of Q1 on F.Cu
+[net_conflict]: Pad net (CHG_INH) doesn't match net given by schematic (/CHG_INH).
+    Local override; warning
+    @(39.4000 mm, 2.9500 mm): Pad 1 [CHG_INH] of Q2 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(39.4000 mm, 1.0500 mm): Pad 2 [GND] of Q2 on F.Cu
+[net_conflict]: Pad net (CHG_EN) doesn't match net given by schematic (/CHG_EN).
+    Local override; warning
+    @(37.4000 mm, 2.0000 mm): Pad 3 [CHG_EN] of Q2 on F.Cu
+[net_conflict]: Pad net (VBUS) doesn't match net given by schematic (/VBUS).
+    Local override; warning
+    @(64.7500 mm, 23.7500 mm): Pad 1 [VBUS] of Q4 on F.Cu
+[net_conflict]: Pad net (VSYS) doesn't match net given by schematic (/VSYS).
+    Local override; warning
+    @(64.7500 mm, 21.8500 mm): Pad 2 [VSYS] of Q4 on F.Cu
+[net_conflict]: Pad net (VBAT) doesn't match net given by schematic (/VBAT).
+    Local override; warning
+    @(62.4500 mm, 22.8000 mm): Pad 3 [VBAT] of Q4 on F.Cu
+[net_conflict]: Pad net (SD_PWR_N) doesn't match net given by schematic (/SD_PWR_N).
+    Local override; warning
+    @(72.1500 mm, 17.1500 mm): Pad 1 [SD_PWR_N] of Q5 on F.Cu
+[net_conflict]: Pad net (3V3) doesn't match net given by schematic (/3V3).
+    Local override; warning
+    @(72.1500 mm, 15.2500 mm): Pad 2 [3V3] of Q5 on F.Cu
+[net_conflict]: Pad net (SD_VDD) doesn't match net given by schematic (/SD_VDD).
+    Local override; warning
+    @(69.8500 mm, 16.2000 mm): Pad 3 [SD_VDD] of Q5 on F.Cu
+[net_conflict]: Pad net (VIN) doesn't match net given by schematic (/VIN).
+    Local override; warning
+    @(56.5750 mm, 17.4000 mm): Pad 1 [VIN] of R3 on F.Cu
+[net_conflict]: Pad net (VREF) doesn't match net given by schematic (/VREF).
+    Local override; warning
+    @(58.2250 mm, 17.4000 mm): Pad 2 [VREF] of R3 on F.Cu
+[net_conflict]: Pad net (VIN) doesn't match net given by schematic (/VIN).
+    Local override; warning
+    @(53.2000 mm, 22.6250 mm): Pad 1 [VIN] of R4 on F.Cu
+[net_conflict]: Pad net (SENSE) doesn't match net given by schematic (/SENSE).
+    Local override; warning
+    @(53.2000 mm, 20.9750 mm): Pad 2 [SENSE] of R4 on F.Cu
+[net_conflict]: Pad net (SENSE) doesn't match net given by schematic (/SENSE).
+    Local override; warning
+    @(55.0000 mm, 22.6250 mm): Pad 1 [SENSE] of R5 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(55.0000 mm, 20.9750 mm): Pad 2 [GND] of R5 on F.Cu
+[net_conflict]: Pad net (SHUNT_G) doesn't match net given by schematic (/SHUNT_G).
+    Local override; warning
+    @(51.4000 mm, 22.6250 mm): Pad 1 [SHUNT_G] of R6 on F.Cu
+[net_conflict]: Pad net (SENSE) doesn't match net given by schematic (/SENSE).
+    Local override; warning
+    @(51.4000 mm, 20.9750 mm): Pad 2 [SENSE] of R6 on F.Cu
+[net_conflict]: Pad net (VIN) doesn't match net given by schematic (/VIN).
+    Local override; warning
+    @(49.6000 mm, 22.6250 mm): Pad 1 [VIN] of R7 on F.Cu
+[net_conflict]: Pad net (SHUNT_G) doesn't match net given by schematic (/SHUNT_G).
+    Local override; warning
+    @(49.6000 mm, 20.9750 mm): Pad 2 [SHUNT_G] of R7 on F.Cu
+[net_conflict]: Pad net (PROG) doesn't match net given by schematic (/PROG).
+    Local override; warning
+    @(37.5750 mm, 8.0000 mm): Pad 1 [PROG] of R8 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(39.2250 mm, 8.0000 mm): Pad 2 [GND] of R8 on F.Cu
+[net_conflict]: Pad net (VIN) doesn't match net given by schematic (/VIN).
+    Local override; warning
+    @(37.5750 mm, 4.6000 mm): Pad 1 [VIN] of R9 on F.Cu
+[net_conflict]: Pad net (CHG_EN) doesn't match net given by schematic (/CHG_EN).
+    Local override; warning
+    @(39.2250 mm, 4.6000 mm): Pad 2 [CHG_EN] of R9 on F.Cu
+[net_conflict]: Pad net (CHG_INH) doesn't match net given by schematic (/CHG_INH).
+    Local override; warning
+    @(37.5750 mm, 6.3000 mm): Pad 1 [CHG_INH] of R11 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(39.2250 mm, 6.3000 mm): Pad 2 [GND] of R11 on F.Cu
+[net_conflict]: Pad net (CHRG_N) doesn't match net given by schematic (/CHRG_N).
+    Local override; warning
+    @(24.2000 mm, 26.3250 mm): Pad 1 [CHRG_N] of R13 on F.Cu
+[net_conflict]: Pad net (3V3) doesn't match net given by schematic (/3V3).
+    Local override; warning
+    @(24.2000 mm, 24.6750 mm): Pad 2 [3V3] of R13 on F.Cu
+[net_conflict]: Pad net (DONE_N) doesn't match net given by schematic (/DONE_N).
+    Local override; warning
+    @(26.0000 mm, 26.3250 mm): Pad 1 [DONE_N] of R14 on F.Cu
+[net_conflict]: Pad net (3V3) doesn't match net given by schematic (/3V3).
+    Local override; warning
+    @(26.0000 mm, 24.6750 mm): Pad 2 [3V3] of R14 on F.Cu
+[net_conflict]: Pad net (VIN) doesn't match net given by schematic (/VIN).
+    Local override; warning
+    @(38.0000 mm, 14.2250 mm): Pad 1 [VIN] of R15 on F.Cu
+[net_conflict]: Pad net (NTC) doesn't match net given by schematic (/NTC).
+    Local override; warning
+    @(38.0000 mm, 12.5750 mm): Pad 2 [NTC] of R15 on F.Cu
+[net_conflict]: Pad net (NTC) doesn't match net given by schematic (/NTC).
+    Local override; warning
+    @(39.8000 mm, 14.2250 mm): Pad 1 [NTC] of R16 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(39.8000 mm, 12.5750 mm): Pad 2 [GND] of R16 on F.Cu
+[net_conflict]: Pad net (CC1) doesn't match net given by schematic (/CC1).
+    Local override; warning
+    @(75.6000 mm, 23.8250 mm): Pad 1 [CC1] of R17 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(75.6000 mm, 22.1750 mm): Pad 2 [GND] of R17 on F.Cu
+[net_conflict]: Pad net (CC2) doesn't match net given by schematic (/CC2).
+    Local override; warning
+    @(77.4000 mm, 23.8250 mm): Pad 1 [CC2] of R18 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(77.4000 mm, 22.1750 mm): Pad 2 [GND] of R18 on F.Cu
+[net_conflict]: Pad net (VBUS) doesn't match net given by schematic (/VBUS).
+    Local override; warning
+    @(62.7750 mm, 25.6000 mm): Pad 1 [VBUS] of R19 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(64.4250 mm, 25.6000 mm): Pad 2 [GND] of R19 on F.Cu
+[net_conflict]: Pad net (LED_K) doesn't match net given by schematic (/LED_K).
+    Local override; warning
+    @(73.1750 mm, 25.3000 mm): Pad 1 [LED_K] of R20 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(74.8250 mm, 25.3000 mm): Pad 2 [GND] of R20 on F.Cu
+[net_conflict]: Pad net (3V3) doesn't match net given by schematic (/3V3).
+    Local override; warning
+    @(14.8000 mm, 26.3250 mm): Pad 1 [3V3] of R21 on F.Cu
+[net_conflict]: Pad net (EN) doesn't match net given by schematic (/EN).
+    Local override; warning
+    @(14.8000 mm, 24.6750 mm): Pad 2 [EN] of R21 on F.Cu
+[net_conflict]: Pad net (VBAT) doesn't match net given by schematic (/VBAT).
+    Local override; warning
+    @(37.2000 mm, 25.4250 mm): Pad 1 [VBAT] of R22 on F.Cu
+[net_conflict]: Pad net (VBAT_SENSE) doesn't match net given by schematic (/VBAT_SENSE).
+    Local override; warning
+    @(37.2000 mm, 23.7750 mm): Pad 2 [VBAT_SENSE] of R22 on F.Cu
+[net_conflict]: Pad net (VBAT_SENSE) doesn't match net given by schematic (/VBAT_SENSE).
+    Local override; warning
+    @(39.0000 mm, 25.4250 mm): Pad 1 [VBAT_SENSE] of R23 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(39.0000 mm, 23.7750 mm): Pad 2 [GND] of R23 on F.Cu
+[net_conflict]: Pad net (VIN) doesn't match net given by schematic (/VIN).
+    Local override; warning
+    @(42.6000 mm, 25.4250 mm): Pad 1 [VIN] of R24 on F.Cu
+[net_conflict]: Pad net (VIN_SENSE) doesn't match net given by schematic (/VIN_SENSE).
+    Local override; warning
+    @(42.6000 mm, 23.7750 mm): Pad 2 [VIN_SENSE] of R24 on F.Cu
+[net_conflict]: Pad net (VIN_SENSE) doesn't match net given by schematic (/VIN_SENSE).
+    Local override; warning
+    @(44.4000 mm, 25.4250 mm): Pad 1 [VIN_SENSE] of R25 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(44.4000 mm, 23.7750 mm): Pad 2 [GND] of R25 on F.Cu
+[net_conflict]: Pad net (3V3) doesn't match net given by schematic (/3V3).
+    Local override; warning
+    @(7.5000 mm, 6.4250 mm): Pad 1 [3V3] of R27 on F.Cu
+[net_conflict]: Pad net (CAM_SIOD) doesn't match net given by schematic (/CAM_SIOD).
+    Local override; warning
+    @(7.5000 mm, 4.7750 mm): Pad 2 [CAM_SIOD] of R27 on F.Cu
+[net_conflict]: Pad net (3V3) doesn't match net given by schematic (/3V3).
+    Local override; warning
+    @(9.3000 mm, 6.4250 mm): Pad 1 [3V3] of R28 on F.Cu
+[net_conflict]: Pad net (CAM_SIOC) doesn't match net given by schematic (/CAM_SIOC).
+    Local override; warning
+    @(9.3000 mm, 4.7750 mm): Pad 2 [CAM_SIOC] of R28 on F.Cu
+[net_conflict]: Pad net (2V8) doesn't match net given by schematic (/2V8).
+    Local override; warning
+    @(11.1000 mm, 6.4250 mm): Pad 1 [2V8] of R30 on F.Cu
+[net_conflict]: Pad net (CAM_RST) doesn't match net given by schematic (/CAM_RST).
+    Local override; warning
+    @(11.1000 mm, 4.7750 mm): Pad 2 [CAM_RST] of R30 on F.Cu
+[net_conflict]: Pad net (SD_VDD) doesn't match net given by schematic (/SD_VDD).
+    Local override; warning
+    @(70.1750 mm, 1.2000 mm): Pad 1 [SD_VDD] of R31 on F.Cu
+[net_conflict]: Pad net (SD_D0) doesn't match net given by schematic (/SD_D0).
+    Local override; warning
+    @(71.8250 mm, 1.2000 mm): Pad 2 [SD_D0] of R31 on F.Cu
+[net_conflict]: Pad net (SD_VDD) doesn't match net given by schematic (/SD_VDD).
+    Local override; warning
+    @(70.1750 mm, 2.9000 mm): Pad 1 [SD_VDD] of R32 on F.Cu
+[net_conflict]: Pad net (SD_D1) doesn't match net given by schematic (/SD_D1).
+    Local override; warning
+    @(71.8250 mm, 2.9000 mm): Pad 2 [SD_D1] of R32 on F.Cu
+[net_conflict]: Pad net (SD_VDD) doesn't match net given by schematic (/SD_VDD).
+    Local override; warning
+    @(70.1750 mm, 4.6000 mm): Pad 1 [SD_VDD] of R33 on F.Cu
+[net_conflict]: Pad net (SD_D2) doesn't match net given by schematic (/SD_D2).
+    Local override; warning
+    @(71.8250 mm, 4.6000 mm): Pad 2 [SD_D2] of R33 on F.Cu
+[net_conflict]: Pad net (SD_VDD) doesn't match net given by schematic (/SD_VDD).
+    Local override; warning
+    @(70.1750 mm, 6.3000 mm): Pad 1 [SD_VDD] of R34 on F.Cu
+[net_conflict]: Pad net (SD_D3) doesn't match net given by schematic (/SD_D3).
+    Local override; warning
+    @(71.8250 mm, 6.3000 mm): Pad 2 [SD_D3] of R34 on F.Cu
+[net_conflict]: Pad net (SD_VDD) doesn't match net given by schematic (/SD_VDD).
+    Local override; warning
+    @(70.1750 mm, 8.0000 mm): Pad 1 [SD_VDD] of R35 on F.Cu
+[net_conflict]: Pad net (SD_CMD) doesn't match net given by schematic (/SD_CMD).
+    Local override; warning
+    @(71.8250 mm, 8.0000 mm): Pad 2 [SD_CMD] of R35 on F.Cu
+[net_conflict]: Pad net (3V3) doesn't match net given by schematic (/3V3).
+    Local override; warning
+    @(39.5000 mm, 21.0250 mm): Pad 1 [3V3] of R40 on F.Cu
+[net_conflict]: Pad net (FB33) doesn't match net given by schematic (/FB33).
+    Local override; warning
+    @(39.5000 mm, 19.3750 mm): Pad 2 [FB33] of R40 on F.Cu
+[net_conflict]: Pad net (FB33) doesn't match net given by schematic (/FB33).
+    Local override; warning
+    @(41.3000 mm, 21.0250 mm): Pad 1 [FB33] of R41 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/GND).
+    Local override; warning
+    @(41.3000 mm, 19.3750 mm): Pad 2 [GND] of R41 on F.Cu
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(34.0000 mm, 25.8000 mm): Footprint TP1
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(34.0000 mm, 22.8000 mm): Footprint TP3
+
+** End of Report **

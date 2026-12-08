@@ -51,7 +51,7 @@
 	(fp_line (start -8.20 -1.01) (end 8.20 -1.01) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 8.20 -1.01) (end 8.20 4.39) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 8.20 4.39) (end -8.20 4.39) (layer F.CrtYd) (width 0.05))
-	(model "dyn.3dshapes/FPC-SMD_24P-P0.50_AFC01-S24FCA-00.wrl"
+	(model "${KIPRJMOD}/lib/dyn.3dshapes/FPC-SMD_24P-P0.50_AFC01-S24FCA-00.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))
